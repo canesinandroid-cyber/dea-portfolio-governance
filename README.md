@@ -97,8 +97,9 @@ relative to the sampling noise.
 
 `replication/reproduce_v1.py` reproduces the assessment of the thematic R&D portfolios of the
 Brazilian Agricultural Research Corporation (Embrapa) that started in the authors' MBA final project
-(Santos et al., 2024). Its input files are Embrapa records; they are not distributed here and are
-available upon reasonable request, subject to authorization by Embrapa.
+(Santos et al., 2024). Its input files are Embrapa records, deposited in Zenodo with restricted access
+([10.5281/zenodo.25135773](https://doi.org/10.5281/zenodo.25135773)); access is granted upon reasonable
+request, subject to authorization by Embrapa.
 
 ```bash
 python replication/reproduce_v1.py DATA_DIR OUT_DIR --boot 2000 --workers 2
