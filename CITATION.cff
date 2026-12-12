@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "dea-portfolio-governance: Data envelopment analysis for R&D portfolio governance"
+version: "1.0.0"
+doi: "10.5281/zenodo.25135483"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/canesinandroid-cyber/dea-portfolio-governance"
+type: software
+abstract: >-
+  Python tools for assessing the efficiency of R&D portfolios with data envelopment analysis:
+  reconciliation of reported totals with their records, dimensionality rules, input-oriented CRS,
+  VRS and NIRS scores, returns-to-scale classes and test, slacks, peers and input excess, units
+  efficient by construction, leave-one-out influence, ordinal weight restrictions and Simar-Wilson
+  bootstrap confidence intervals.
+keywords:
+  - data envelopment analysis
+  - R&D portfolio management
+  - research and development management
+  - bootstrap
+  - returns to scale
+  - data reconciliation
+  - agricultural research
+authors:
+  - family-names: Canesin
+    given-names: Carlos Henrique
+    orcid: "https://orcid.org/0000-0001-6956-7548"
+    affiliation: "Universidade Católica de Brasília (UCB); Brazilian Agricultural Research Corporation (Embrapa)"
+  - family-names: Santos
+    given-names: Aline Silva
+    affiliation: "Brazilian Agricultural Research Corporation (Embrapa)"
+  - family-names: Corrêa
+    given-names: Filipe Toscano de Brito Simões
+    affiliation: "Embrapa Beef Cattle"
+  - family-names: Lovato
+    given-names: Iriana
+    affiliation: "Embrapa Agrosilvopastoral"
+  - family-names: Souza
+    given-names: Juan Diego Ferelli de
+    orcid: "https://orcid.org/0000-0001-8945-580X"
+    affiliation: "Embrapa Territorial"
+  - family-names: Noronha Júnior
+    given-names: Newton Cavalcanti de
+    affiliation: "Embrapa Rice and Beans"

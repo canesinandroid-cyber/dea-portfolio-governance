@@ -1,0 +1,65 @@
+{
+ "title": "dea-portfolio-governance: Data envelopment analysis for R&D portfolio governance",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "publication_date": "2026-12-12",
+ "language": "eng",
+ "creators": [
+  {
+   "name": "Canesin, Carlos Henrique",
+   "affiliation": "Universidade Católica de Brasília (UCB); Brazilian Agricultural Research Corporation (Embrapa)",
+   "orcid": "0000-0001-6956-7548"
+  },
+  {
+   "name": "Santos, Aline Silva",
+   "affiliation": "Brazilian Agricultural Research Corporation (Embrapa)"
+  },
+  {
+   "name": "Corrêa, Filipe Toscano de Brito Simões",
+   "affiliation": "Embrapa Beef Cattle"
+  },
+  {
+   "name": "Lovato, Iriana",
+   "affiliation": "Embrapa Agrosilvopastoral"
+  },
+  {
+   "name": "Souza, Juan Diego Ferelli de",
+   "affiliation": "Embrapa Territorial",
+   "orcid": "0000-0001-8945-580X"
+  },
+  {
+   "name": "Noronha Júnior, Newton Cavalcanti de",
+   "affiliation": "Embrapa Rice and Beans"
+  }
+ ],
+ "description": "<p>Python tools for assessing the efficiency of research and development (R&amp;D) portfolios with data envelopment analysis (DEA) in a form that a portfolio steering committee can rely on. Data reconciliation, the check of the number of units against the numbers of inputs and outputs, returns-to-scale testing, bootstrap inference and influence analysis are treated as parts of the estimation.</p><ul><li>Reconciliation of reported totals with the records behind them</li><li>Dimensionality rules of thumb for the number of units</li><li>Input-oriented CRS, VRS and NIRS scores, super-efficiency, returns-to-scale classes and the Simar-Wilson (2002) test of constant returns</li><li>Phase-II slacks, peers and input excess; units efficient by construction</li><li>Leave-one-out influence of each efficient unit</li><li>Bias-corrected scores and confidence intervals from the Simar-Wilson (1998) smoothed bootstrap</li><li>Ordinal restrictions on output weights (assurance regions)</li></ul><p>Linear programs are solved with HiGHS through SciPy. The package holds a command line, simulated data for trying it, tests, and the script used in the assessment of the thematic R&amp;D portfolios of the Brazilian Agricultural Research Corporation (Embrapa); the Embrapa records are not distributed and are available upon request, subject to authorization by Embrapa. A protocol for managers, in Portuguese, documents the procedure (doi:10.5281/zenodo.25135485).</p>",
+ "license": "MIT",
+ "keywords": [
+  "data envelopment analysis",
+  "R&D portfolio management",
+  "research and development management",
+  "bootstrap",
+  "returns to scale",
+  "data reconciliation",
+  "agricultural research",
+  "Python"
+ ],
+ "related_identifiers": [
+  {
+   "relation": "isSupplementTo",
+   "identifier": "https://github.com/canesinandroid-cyber/dea-portfolio-governance/tree/v1.0.0",
+   "resource_type": "software"
+  },
+  {
+   "relation": "isDocumentedBy",
+   "identifier": "10.5281/zenodo.25135485",
+   "resource_type": "publication-technicalnote"
+  },
+  {
+   "relation": "references",
+   "identifier": "http://www.alice.cnptia.embrapa.br/alice/handle/doc/1166882",
+   "resource_type": "publication-thesis"
+  }
+ ],
+ "notes": "The code was written with the assistance of Claude (Anthropic), an artificial intelligence system, under the supervision of the first author."
+}

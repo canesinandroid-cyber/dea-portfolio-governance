@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+dea_results/
+results/
+examples/portfolios.csv
+examples/records.csv
+data/
+*.egg-info/
+build/
+dist/
