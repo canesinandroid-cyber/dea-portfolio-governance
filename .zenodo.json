@@ -47,7 +47,7 @@
  "related_identifiers": [
   {
    "relation": "isSupplementTo",
-   "identifier": "https://github.com/canesinandroid-cyber/dea-portfolio-governance/tree/v1.0.0",
+   "identifier": "https://github.com/canesinandroid-cyber/dea-portfolio-governance",
    "resource_type": "software"
   },
   {
